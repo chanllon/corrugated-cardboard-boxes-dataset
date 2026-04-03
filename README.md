@@ -3,7 +3,7 @@
 This Corrugated-Cardboard-Boxes-Dataset comprises images collected from online purchases, focusing on parcels and their surroundings at courier stations. Each image is taken head-on, using a smartphone camera. After gathering intact, and undamaged samples, deliberate damage was introduced to different parcels. This damage included punctures, scratches, dropping from heights, stepping on, and applying pressure with heavy objects. The dataset specifically captures images of the damaged parcels.
 
 ## Citation
-If you use our dataset in your research, please kindly citing our work::
+If you use our dataset in your research, please kindly citing our work:
 
 [1]Zhi Chen, Cuifeng Du, Xiujie Huang, Zelong Lin, Yuyu Zhou, Quanlong Guan, Zhefu Li, Shuanghuan Lv, Xiaofeng Wu, Xiaotian Zhuang. Deformation and penetration hybrid detection-net for parcels inspection in industrial supply chain (ICASSP). 2024
 
